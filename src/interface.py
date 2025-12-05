@@ -24,7 +24,9 @@ class Cat(Animal):
         return "Meow!"
     
     
-    
+class Mouse(Animal):
+    def make_sound(self):
+        print("sssiig")    
 
 # Example usage: below throws a type error, when the method is not overridden
 # class Dog(Animal):

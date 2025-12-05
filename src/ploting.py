@@ -1,4 +1,3 @@
-# %% 
 import matplotlib.pyplot as plt
 import numpy as nb
 import pandas as pd
