@@ -6,7 +6,7 @@ authors = [
     {name = "AaronOtu",email = "aaronotu99@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.13,<3.15"
 dependencies = [
     "requests (>=2.32.3,<3.0.0)",
     "python-dotenv (>=1.0.1,<2.0.0)",
@@ -15,7 +15,10 @@ dependencies = [
     "pandas (>=2.3.3,<3.0.0)",
     "matplotlib (>=3.10.6,<4.0.0)",
     "notebook (>=7.4.7,<8.0.0)",
-    "ipykernel (>=6.30.1,<7.0.0)"
+    "ipykernel (>=6.30.1,<7.0.0)",
+    "torch (>=2.10.0,<3.0.0)",
+    "transformers (>=5.1.0,<6.0.0)",
+    "pillow (>=12.1.0,<13.0.0)"
 ]
 
 
